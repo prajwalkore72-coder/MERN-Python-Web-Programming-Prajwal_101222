@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 0;
+}
+
+/* Main Container */
+.container {
+    width: 400px;
+    margin: 70px auto;
+    padding: 25px;
+    background-color: white;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+/* Headings */
+h1 {
+    color: #a52a2a;
+    font-size: 25px;
+}
+
+h2 {
+    color: #333;
+}
+
+/* Form Labels */
+label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Input Fields */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+/* Buttons */
+button, .btn {
+    display: inline-block;
+    background-color: #a52a2a;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover, .btn:hover {
+    background-color: #7d1f1f;
+}
+
+/* Paragraph */
+p {
+    margin-top: 20px;
+}
+
+/* Links */
+a {
+    color: #a52a2a;
+}

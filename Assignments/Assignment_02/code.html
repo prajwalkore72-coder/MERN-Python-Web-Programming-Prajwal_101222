@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunbeam Registration Form</title>
+</head>
+
+<body>
+
+<center>
+
+    <!-- Sunbeam Logo -->
+    <img src="./Sunbeam.jpg"
+         width="400"
+         height="150"
+         alt="Sunbeam Logo">
+
+    <h1>Sunbeam Registration Form</h1>
+
+    <table align="center" border="0" width="90%">
+        <tr>
+
+            <td width="50%" align="center">
+
+                <!-- YouTube Video -->
+                <iframe
+                    width="450"
+                    height="205"
+                    src="https://www.youtube.com/embed/02q9aAVv1NI"
+                    title="Sunbeam Institute Video"
+                    allowfullscreen>
+                </iframe>
+
+            </td>
+
+            <td width="50%" align="left">
+
+                <form>
+
+                    <table>
+
+                        <tr>
+                            <td><b>Name:</b></td>
+                            <td>
+                                <input type="text" name="name" required>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><b>BirthDate:</b></td>
+                            <td>
+                                <input type="date" name="birthdate">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Email:</b></td>
+                            <td>
+                                <input type="email" name="email" required>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Password:</b></td>
+                            <td>
+                                <input type="password" name="password" required>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Address:</b></td>
+                            <td>
+                                <textarea name="address" rows="5" cols="18"></textarea>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Gender:</b></td>
+                            <td>
+                                <input type="radio" name="gender" value="Male"> Male
+                                <input type="radio" name="gender" value="Female"> Female
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Upload Photo:</b></td>
+                            <td>
+                                <input type="file" name="photo">
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Select your Course:</b></td>
+                            <td>
+                                <select name="course">
+                                    <option value="">Select course</option>
+                                    <option value="Java">Java</option>
+                                    <option value="CPP">CPP</option>
+                                    <option value="OS">OS</option>
+                                </select>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td><b>Skill Set:</b></td>
+                            <td>
+                                <input type="checkbox" name="skill" value="Java"> Java
+                                <input type="checkbox" name="skill" value="CPP"> CPP
+                                <input type="checkbox" name="skill" value="OS"> OS
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td></td>
+                            <td>
+                                <input type="submit" value="Register">
+                                <input type="reset" value="Clear">
+                            </td>
+                        </tr>
+
+                    </table>
+
+                </form>
+
+            </td>
+
+        </tr>
+    </table>
+
+</center>
+
+</body>
+</html>
