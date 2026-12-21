@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunbeam Course Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Q1. Main Heading -->
+    <header>
+        <h1 id="mainHeading">Sunbeam Course Management System</h1>
+        <h2 id="subHeading">Available Courses</h2>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#modules">Modules</a>
+        <a href="#faculty">Faculty</a>
+        <a href="#schedules">Schedules</a>
+    </nav>
+
+    <main id="home">
+
+        <!-- Q2. Course Information Table -->
+        <h2>Course Information</h2>
+
+        <table id="courseTable">
+            <thead>
+                <tr>
+                    <th>Course ID</th>
+                    <th>Course Name</th>
+                    <th>Duration</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr class="course">
+                    <td>C101</td>
+                    <td>PG-DAC</td>
+                    <td>6 Months</td>
+                    <td>Active</td>
+                </tr>
+
+                <tr class="course">
+                    <td>C102</td>
+                    <td>PG-DBDA</td>
+                    <td>6 Months</td>
+                    <td>Active</td>
+                </tr>
+
+                <tr class="course">
+                    <td>C103</td>
+                    <td>PG-DESD</td>
+                    <td>6 Months</td>
+                    <td>Inactive</td>
+                </tr>
+
+                <tr class="course">
+                    <td>C104</td>
+                    <td>Python Web Development</td>
+                    <td>1 Month</td>
+                    <td>Active</td>
+                </tr>
+
+                <tr class="course">
+                    <td>C105</td>
+                    <td>IoT</td>
+                    <td>1 Month</td>
+                    <td>Inactive</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Course Registration Link -->
+        <p class="registration">
+            <a href="mailto:info@sunbeaminfo.in">
+                Click Here for Course Registration
+            </a>
+        </p>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Copyright © Sunbeam Infotech</p>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
