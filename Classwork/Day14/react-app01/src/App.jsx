@@ -14,7 +14,7 @@ export default function App() {
       <h1>Hello, React!</h1>
       <Person
         name="Nilesh Ghule"
-        image="/icons.svg"
+        image="/favicon.svg"
         age={35}
         address="Pune & Karad"
         courses={courses}
