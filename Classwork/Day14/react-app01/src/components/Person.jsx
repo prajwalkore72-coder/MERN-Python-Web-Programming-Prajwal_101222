@@ -1,33 +1,21 @@
-import Course from "./Course";
-import personImg from "../assets/react.svg";
+import Course from './Course';
 
-export default function Person() {
-  const name = "Nilesh Ghule";
-  const age = 40;
-  const addr = "Pune, Maharashtra";
-
-  const courses = [
-    { title: "MERN Full Stack", duration: 80, fees: 14000 },
-    { title: "Java Full Stack", duration: 120, fees: 18000 },
-    { title: "Agentic AI", duration: 60, fees: 12000 },
-    { title: "Device Drivers", duration: 150, fees: 24000 },
-  ];
-
+export default function Person({ name, image, age, address, courses = [] }) {
   return (
-    <div className="person-card">
-      <img src={personImg} alt={name} width={120} />
+    <section className="person-card">
+      {image && <img src={image} alt={name} width={120} />}
       <h4>{name.toUpperCase()}</h4>
       <div>Age: {age + 1}</div>
-      <div>Address: {addr}</div>
-
+      <div>Address: {address}</div>
       <hr />
-
-      <h5>Courses</h5>
-      <div className="course-list">
-        {courses.map((course) => (
-          <Course key={course.title} info={course} />
-        ))}
-      </div>
-    </div>
+      {courses.map((course) => (
+        <Course
+          key={course.title}
+          title={course.title}
+          duration={course.duration}
+          fees={course.fees}
+        />
+      ))}
+    </section>
   );
 }
